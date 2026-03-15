@@ -1,0 +1,5 @@
+package main
+
+func Main() {
+    println("Hello, 111122!")
+}
